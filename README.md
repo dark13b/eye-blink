@@ -50,6 +50,7 @@ It builds two eyes from formulas, runs both methods on them, and ends with `SELF
 
 - Tried on two characters and the formula eye. The second character passed 18 of 20 checks.
 - The realistic film of our character has hand work that the scripts do not make: tear line, pore map, strand lashes, and the final shape of the shut lid.
+- No licence has been chosen yet, so all rights stay with the author.
 - The general scripts' output has not been imported into Unreal yet. The blink they were made from runs there.
 - The character herself is not included, only renders of her.
 

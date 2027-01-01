@@ -68,6 +68,7 @@ Two values are ours: the muscle is slowed down (900 instead of 600) and starts s
 - **Paint matched on the open eye goes blotchy on the shut lid.** Render the shut eye with flat light, level the spots of 1 to 5 mm against their surroundings, and give that correction only to the shut map. Do it again after every change of the shape: an old correction left a bright upright streak beside the nose.
 - **A correction has to run out softly past the corners.** Otherwise a line shows at the nose and the temple.
 - **The front view hides the worst fault.** The area under the brow was swollen on the shut lid, and nobody saw it until the eye was turned to the side.
+- **The blink can leave an upright edge where the lid meets the side of the nose.** It shows only from the side. Smoothing that area took it away, but the smoothing has to stop below the brow: one try that reached it left a small bump there.
 - **Check against photos and the concept, not against your last version.** That is how the bent closing line, the lashes that did not hang and a sharp edge beside the nose were found, after every number had passed.
 
 ## Done by hand, not in the scripts
